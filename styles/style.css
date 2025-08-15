@@ -1,0 +1,161 @@
+@font-face {
+    font-family: 'Roboto';
+    src: local('Roboto'),
+        url('/styles/Roboto/static/Roboto-BoldItalic.ttf') format('truetype');
+}
+
+html {
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 10%;
+    height: auto;
+}
+
+.logo p {
+    color: #333;
+    font-weight: 900;
+    font-size: 32px;
+    margin: 0;
+}
+
+.clock {
+    font-size: 25px;
+    font-weight: bold;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    width: 100%;
+}
+
+.content-text h2 {
+    font-size: 60px;
+    color: #414141;
+    margin: 0 0 15px 0;
+}
+
+.content-text p {
+    font-size: 45px;
+    color: rgb(165, 165, 165);
+    line-height: 1.4;
+    margin: 0;
+}
+
+.content-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-image img {
+    width: 50%;
+}
+
+.search-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 70%;
+    margin-top: 30px;
+}
+
+.search-bar img {
+    position: absolute;
+    left: 12px;
+    width: 18px;
+    height: 18px;
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+.search-bar input {
+    padding: 10px 15px 10px 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(243, 241, 241);
+    font-size: 14px;
+    outline: none;
+    width: 80%;
+}
+
+.search-bar input:focus {
+    background-color: #f0f0f0;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.container-weather {
+    width: 70%;
+    height: 220px;
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    font-family: 'Arial', sans-serif;
+}
+
+.temp-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.temp-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.temp-image img {
+    width: 100px;
+    height: 100px;
+}
+
+.temp-text {
+    flex: 2;
+    margin-left: 20px;
+}
+
+.temp-text p {
+    margin: 5px 0;
+    font-weight: 300;
+    font-size: 20px;
+    color: #333;
+}
+
+.temp-text h2 {
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 45px;
+    color: #111;
+}
