@@ -37,11 +37,17 @@ function transformData(data) {
     }
 }
 
+const logo = document.querySelector('.logo');
+
+logo.addEventListener('click', () => {
+    window.location.reload();
+});
+
 const searchBtn = document.querySelector('.search-button');
 const searchInput = document.querySelector('.search-input');
 const container = document.querySelector('.container');
 
-searchBtn.addEventListener('click', async () => {
+async function handleSearch() {
     container.innerHTML = '';
     let value = searchInput.value;
     if (value === '') {
@@ -52,7 +58,17 @@ searchBtn.addEventListener('click', async () => {
     const weatherData = await getLocation(value);
     displayWeatherData(weatherData);
     searchInput.value = '';
-})
+}
+
+searchBtn.addEventListener('click', async () => {
+    await handleSearch();
+});
+
+searchInput.addEventListener('keydown', async (event) => {
+    if (event.key === 'Enter') {
+        await handleSearch();
+    }
+});
 
 function displayWeatherData(weatherData) {
     const containerWeatherData = document.createElement('div');
